@@ -1,0 +1,20 @@
+### 📌 `.gitignore`
+```gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+
+# Ambiente virtual
+venv/
+.env/
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# QR Codes gerados
+qrcodes/
